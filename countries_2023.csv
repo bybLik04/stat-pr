@@ -1,0 +1,218 @@
+iso,name,region,life
+NGA,Nigeria,SSF,54.462
+TCD,Chad,SSF,55.069
+LSO,Lesotho,SSF,57.375
+CAF,Central African Republic,SSF,57.408
+SSD,South Sudan,SSF,57.617
+SOM,"Somalia, Fed. Rep.",SSF,58.816
+MLI,Mali,SSF,60.439
+GIN,Guinea,SSF,60.74
+BEN,Benin,SSF,60.774
+BFA,Burkina Faso,SSF,61.092
+NER,Niger,SSF,61.183
+SLE,Sierra Leone,SSF,61.786
+COD,"Congo, Dem. Rep.",SSF,61.895
+CIV,Cote d'Ivoire,SSF,61.944
+NRU,Naoero,EAS,62.109
+LBR,Liberia,SSF,62.163
+TGO,Togo,SSF,62.74
+ZWE,Zimbabwe,SSF,62.775
+MOZ,Mozambique,SSF,63.611
+MDG,Madagascar,SSF,63.632
+KEN,Kenya,SSF,63.646
+BDI,Burundi,SSF,63.651
+CMR,Cameroon,SSF,63.7
+GNQ,Equatorial Guinea,SSF,63.707
+GNB,Guinea-Bissau,SSF,64.085
+SWZ,Eswatini,SSF,64.123
+AGO,Angola,SSF,64.617
+HTI,Haiti,LCN,64.936
+PSE,West Bank and Gaza,MEA,65.17
+GHA,Ghana,SSF,65.498
+COG,"Congo, Rep.",SSF,65.772
+GMB,"Gambia, The",SSF,65.86
+DJI,Djibouti,MEA,65.987
+AFG,Afghanistan,MEA,66.035
+PNG,Papua New Guinea,EAS,66.134
+ZAF,South Africa,SSF,66.139
+SDN,Sudan,SSF,66.331
+ZMB,Zambia,SSF,66.349
+KIR,Kiribati,EAS,66.473
+COM,Comoros,SSF,66.777
+MMR,Myanmar,EAS,66.889
+MHL,Marshall Islands,EAS,66.945
+TZA,Tanzania,SSF,66.995
+TUV,Tuvalu,EAS,67.105
+FSM,"Micronesia, Fed. Sts.",EAS,67.198
+ETH,Ethiopia,SSF,67.315
+FJI,Fiji,EAS,67.316
+MWI,Malawi,SSF,67.353
+NAM,Namibia,SSF,67.385
+PAK,Pakistan,MEA,67.649
+TLS,Timor-Leste,EAS,67.689
+RWA,Rwanda,SSF,67.785
+UGA,Uganda,SSF,68.252
+GAB,Gabon,SSF,68.337
+MRT,Mauritania,SSF,68.484
+BOL,Bolivia,LCN,68.581
+ERI,Eritrea,SSF,68.624
+SEN,Senegal,SSF,68.683
+LAO,Lao PDR,EAS,68.964
+BWA,Botswana,SSF,69.163
+PLW,Palau,EAS,69.269
+YEM,"Yemen, Rep.",MEA,69.295
+LBY,Libya,MEA,69.339
+STP,Sao Tome and Principe,SSF,69.718
+PHL,Philippines,EAS,69.833
+TKM,Turkmenistan,ECS,70.073
+GUY,Guyana,LCN,70.18
+NPL,Nepal,SAS,70.354
+SLB,Solomon Islands,EAS,70.528
+KHM,Cambodia,EAS,70.668
+GRL,Greenland,ECS,70.9724390243902
+DMA,Dominica,LCN,71.132
+IDN,Indonesia,EAS,71.146
+MDA,Moldova,ECS,71.198
+VCT,St. Vincent and the Grenadines,LCN,71.23
+VUT,Vanuatu,EAS,71.477
+JAM,Jamaica,LCN,71.479
+EGY,"Egypt, Arab Rep.",MEA,71.633
+WSM,Samoa,EAS,71.698
+TJK,Tajikistan,ECS,71.79
+IND,India,SAS,72.003
+SLV,El Salvador,LCN,72.099
+SYR,Syrian Arab Republic,MEA,72.12
+MNG,Mongolia,EAS,72.1224390243902
+KNA,St. Kitts and Nevis,LCN,72.145
+KGZ,Kyrgyz Republic,ECS,72.2487804878049
+IRQ,Iraq,MEA,72.324
+UZB,Uzbekistan,ECS,72.388
+VEN,"Venezuela, RB",LCN,72.514
+GTM,Guatemala,LCN,72.602
+LCA,St. Lucia,LCN,72.697
+ASM,American Samoa,EAS,72.852
+HND,Honduras,LCN,72.884
+TON,Tonga,EAS,72.895
+BTN,Bhutan,SAS,72.975
+RUS,Russian Federation,ECS,73.2546341463415
+MUS,Mauritius,SSF,73.4121951219512
+UKR,Ukraine,ECS,73.422
+TTO,Trinidad and Tobago,LCN,73.49
+BLZ,Belize,LCN,73.566
+SUR,Suriname,LCN,73.631
+PRK,"Korea, Dem. People's Rep.",EAS,73.642
+DOM,Dominican Republic,LCN,73.72
+PRY,Paraguay,LCN,73.844
+BLR,Belarus,ECS,74.1837804878049
+KAZ,Kazakhstan,ECS,74.402
+AZE,Azerbaijan,ECS,74.429
+GEO,Georgia,ECS,74.496
+BHS,"Bahamas, The",LCN,74.552
+VNM,Viet Nam,EAS,74.588
+BGD,Bangladesh,SAS,74.672
+NIC,Nicaragua,LCN,74.947
+MEX,Mexico,LCN,75.069
+GRD,Grenada,LCN,75.205
+MAR,Morocco,MEA,75.313
+MKD,North Macedonia,ECS,75.3160975609756
+BRN,Brunei Darussalam,EAS,75.327
+SYC,Seychelles,SSF,75.419512195122
+LVA,Latvia,ECS,75.4268292682927
+BGR,Bulgaria,ECS,75.7560975609756
+BRA,Brazil,LCN,75.848
+CPV,Cabo Verde,SSF,76.059
+SRB,Serbia,ECS,76.1414634146341
+BRB,Barbados,LCN,76.178
+DZA,Algeria,MEA,76.261
+ABW,Aruba,LCN,76.353
+SXM,Sint Maarten (Dutch part),LCN,76.371
+ROU,Romania,ECS,76.4048780487805
+THA,Thailand,EAS,76.412
+TUN,Tunisia,MEA,76.508
+HUN,Hungary,ECS,76.5707317073171
+MYS,Malaysia,EAS,76.657
+CUW,Curacao,LCN,76.8
+TUR,Turkiye,ECS,77.156
+GUM,Guam,EAS,77.209
+VGB,British Virgin Islands,LCN,77.276
+LTU,Lithuania,ECS,77.290243902439
+ECU,Ecuador,LCN,77.392
+ARG,Argentina,LCN,77.395
+ARM,Armenia,ECS,77.4658536585366
+LKA,Sri Lanka,SAS,77.483
+MNE,Montenegro,ECS,77.5878048780488
+ATG,Antigua and Barbuda,LCN,77.598
+IRN,"Iran, Islamic Rep.",MEA,77.654
+COL,Colombia,LCN,77.725
+PER,Peru,LCN,77.74
+JOR,Jordan,MEA,77.814
+LBN,Lebanon,MEA,77.817
+BIH,Bosnia and Herzegovina,ECS,77.85
+CHN,China,EAS,77.953
+TCA,Turks and Caicos Islands,LCN,78.008
+XKX,Kosovo,ECS,78.033
+CUB,Cuba,LCN,78.085
+SVK,Slovak Republic,ECS,78.119512195122
+URY,Uruguay,LCN,78.138
+POL,Poland,ECS,78.2585365853659
+USA,United States,NAC,78.3853658536585
+HRV,Croatia,ECS,78.4731707317073
+SAU,Saudi Arabia,MEA,78.732
+NCL,New Caledonia,EAS,78.766
+EST,Estonia,ECS,78.7926829268293
+MNP,Northern Mariana Islands,EAS,78.808
+PAN,Panama,LCN,79.594
+ALB,Albania,ECS,79.602
+CZE,Czechia,ECS,79.8268292682927
+OMN,Oman,MEA,80.031
+MAF,St. Martin (French part),LCN,80.224
+CYM,Cayman Islands,LCN,80.358
+VIR,Virgin Islands (U.S.),LCN,80.519512195122
+CRI,Costa Rica,LCN,80.799
+IMN,Isle of Man,ECS,80.999
+MDV,Maldives,SAS,81.041
+DEU,Germany,ECS,81.0414634146342
+CHI,Channel Islands,ECS,81.1
+CHL,Chile,LCN,81.167
+GBR,United Kingdom,ECS,81.2380975609756
+BHR,Bahrain,MEA,81.284
+FIN,Finland,ECS,81.5853658536585
+CAN,Canada,NAC,81.6263414634146
+CYP,Cyprus,ECS,81.648
+PRI,Puerto Rico (US),LCN,81.69
+GRC,Greece,ECS,81.7365853658537
+DNK,Denmark,ECS,81.7536585365854
+NZL,New Zealand,EAS,81.7585365853659
+AUT,Austria,ECS,81.7926829268293
+NLD,Netherlands,ECS,81.8634146341464
+SVN,Slovenia,ECS,81.9292682926829
+BMU,Bermuda,NAC,82.309
+PRT,Portugal,ECS,82.3292682926829
+QAT,Qatar,MEA,82.368
+BEL,Belgium,ECS,82.4
+ISL,Iceland,ECS,82.4560975609756
+IRL,Ireland,ECS,82.8073170731707
+FRA,France,ECS,82.8317073170732
+ARE,United Arab Emirates,MEA,82.909
+FRO,Faroe Islands,ECS,82.9521195121951
+NOR,Norway,ECS,83.0121951219512
+AUS,Australia,EAS,83.0512195121951
+SGP,Singapore,EAS,83.0975609756098
+MAC,"Macao SAR, China",EAS,83.1804878048781
+KWT,Kuwait,MEA,83.1878048780488
+ISR,Israel,MEA,83.1951219512195
+SWE,Sweden,ECS,83.309756097561
+LUX,Luxembourg,ECS,83.309756097561
+ITA,Italy,ECS,83.3512195121951
+MLT,Malta,MEA,83.3560975609756
+KOR,"Korea, Rep.",EAS,83.4292682926829
+GIB,Gibraltar,ECS,83.553
+ESP,Spain,ECS,83.9341463414634
+AND,Andorra,ECS,84.041
+JPN,Japan,EAS,84.0412195121951
+PYF,French Polynesia,EAS,84.07
+CHE,Switzerland,ECS,84.1560975609756
+LIE,Liechtenstein,ECS,84.5951219512195
+HKG,"Hong Kong SAR, China",EAS,85.2473170731707
+SMR,San Marino,ECS,85.706
+MCO,Monaco,ECS,86.372
